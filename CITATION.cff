@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  If you use Dardo, please cite it using the metadata from this file.
+type: software
+title: "Dardo: open-source flight simulator and controller for a thrust-vectored VTOL vehicle"
+authors:
+  - family-names: "Contreras"
+    given-names: "Juan Miguel"
+    identifiers:
+      - type: url
+        value: "https://github.com/juanmicl"
+version: "0.1.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/juanmicl/dardo"
+abstract: >-
+  6-DOF flight simulator (quaternions, RK4) for a single-motor, thrust-vectored VTOL
+  vehicle. It includes the cascaded controller (position, reduced attitude, rates and
+  gimbal mixer) with servo lag and rate limits in the loop, and a Monte Carlo harness
+  that measures the probability of a stable hover under dispersed mass, thrust arm,
+  servo speed and thrust.
+keywords:
+  - thrust vector control
+  - flight simulation
+  - VTOL
+  - guidance navigation and control
+  - Monte Carlo
