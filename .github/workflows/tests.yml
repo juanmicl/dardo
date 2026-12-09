@@ -8,7 +8,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6  # v6.0.3+ soporta repositorios SHA-256 (v4 falla con "couldn't find remote ref")
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: "3.13"
